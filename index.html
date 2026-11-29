@@ -56,10 +56,12 @@ h1 em,h2 em{display:inline-block;text-wrap:balance}
 /* ---------- HERO (plein écran) ---------- */
 .hero{position:relative;height:100svh;min-height:640px;max-height:980px;overflow:hidden;text-align:center;color:#fff}
 .hb{position:absolute;inset:0;z-index:0;background:#3a2a1c}
-.hb-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
-.hb-s{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,9,10,.82) 0%,rgba(8,9,10,.55) 26%,rgba(8,9,10,.08) 44%,rgba(8,9,10,0) 56%,rgba(8,9,10,.55) 74%,rgba(8,9,10,.92) 90%,var(--bg) 100%)}
-.ht{position:absolute;left:0;right:0;top:0;z-index:3;padding:max(26px,env(safe-area-inset-top)) var(--pad) 0}
-.ht h1{margin:12px auto 0;max-width:420px;font-size:clamp(38px,10.6vw,46px);text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hb-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.12) translateY(7%);transform-origin:50% 100%}
+.hb-s{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,9,10,.7) 0%,rgba(8,9,10,.35) 16%,rgba(8,9,10,0) 30%,rgba(8,9,10,0) 56%,rgba(8,9,10,.55) 74%,rgba(8,9,10,.92) 90%,var(--bg) 100%)}
+.ht{position:absolute;left:0;right:0;top:0;z-index:3;padding:max(30px,env(safe-area-inset-top)) 16px 0}
+.ht .kicker{font-size:11px;letter-spacing:.24em}
+.ht h1{margin:12px auto 0;font-size:min(8.2vw,34px);line-height:1.06;letter-spacing:-.04em;white-space:nowrap;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.ht h1 em{display:inline}
 .ht .lead{margin-top:12px;font-size:15.5px;color:rgba(255,255,255,.82);max-width:330px}
 .vf{position:absolute;left:8%;right:8%;top:43%;bottom:25%;z-index:2}
 .vc{position:absolute;width:26px;height:26px;border:0 solid rgba(255,255,255,.85)}
@@ -93,7 +95,7 @@ h1 em,h2 em{display:inline-block;text-wrap:balance}
 .deadline b{color:#fff;font-weight:600}
 .dd{color:var(--em);font-weight:600}
 .deadline>span,.fin-gift>span{text-wrap:balance}
-@media (max-height:760px){.ht h1{font-size:34px}.ht .lead{display:none}.vf{top:36%;bottom:27%}}
+@media (max-height:760px){.vf{top:36%;bottom:27%}}
 /* body capped to phone width: proposals are read on phones only */
 body{max-width:560px;margin:0 auto}
 /* phone chrome (démo 05) */
@@ -590,7 +592,7 @@ footer b{display:block;font-family:var(--fd);font-size:17px;color:var(--ink);let
 .js .rv.in{opacity:1;transform:none;filter:blur(0);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
 .js .rv.in.dn{filter:none;transition:none}
 .d3-bg{display:none}
-@media (max-width:370px){.feat{grid-template-columns:1fr}.side{grid-template-columns:1fr}.ht h1{font-size:36px}}
+@media (max-width:370px){.feat{grid-template-columns:1fr}.side{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){
 html{scroll-behavior:auto}
 .js .rv{opacity:1;transform:none;filter:none}
@@ -610,7 +612,6 @@ html{scroll-behavior:auto}
   <div class="ht">
     <p class="kicker">Proposition · Ton application</p>
     <h1>Ils construisent au pays.<br><em>Sans prendre l’avion.</em></h1>
-    <p class="lead">Chaque étape prouvée, contrôlée puis signée avant d’être payée.</p>
   </div>
   <div class="vf" data-cam aria-hidden="true">
     <i class="vc tl"></i><i class="vc tr"></i><i class="vc bl"></i><i class="vc br"></i>
